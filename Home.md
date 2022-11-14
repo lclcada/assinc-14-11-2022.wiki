@@ -1,11 +1,16 @@
 # Aula assíncrona (14/11/22)
 
-### Questão 1: Arrays
+## Questão 1:
 
-### Questão 2: Stack e Queues
+## Questão 2:
 
-### Questão 3: Hash table
+### Item 1: Arrays
 
-### Questão 4: Linked List
+### Item 2: Stack e Queues
 
-### Questão 5: Trees
+
+### Item 3: Hash table
+
+### Item 4: Linked List
+
+### Item 5: Trees
