@@ -14,7 +14,6 @@ Em uma lista encadeada a principal vantagem é que não é necessário reservar 
 ![image](https://user-images.githubusercontent.com/62142509/201789462-e70d4969-4883-4a92-94fd-b80e407b0603.png)
 
 ### Item 2: Stack e Queues
-![image](https://user-images.githubusercontent.com/62142509/201789480-2ea4b17b-a13b-43f2-9a78-85319aa1bfe2.png)
 Pilha e fila devem ser utilizadas para aplicações que apenas utilizam as pontas de uma estrutura, e que de preferência não necessitem o acesso a um elemento no meio dela. Em termos de complexidade essas estruturas acabam sendo mais rápidas porque todas as suas operações básicas tem a menor complexidade possível, ou seja, O(1).
 
 ### Item 3: Hash table
